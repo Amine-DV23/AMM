@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>S.A.F.W - React Native & Laravel Development</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo-section">
+          <div class="logo">
+            <img class="logo" src="logo.png" alt="S.A.F.W Logo" />
+          </div>
+          <div class="site-name">S.A.F.W</div>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+          <li class="dropdown">
+            <a href="#services">
+              <span data-en="Services" data-ar="الخدمات">Services</span>
+              <i class="fas fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="react-native.html" class="dropdown-item">
+                <i class="fab fa-react"></i>
+                <div>
+                  <strong>React Native</strong>
+                  <span
+                    data-en="Cross-platform mobile apps"
+                    data-ar="تطبيقات الجوال متعددة المنصات"
+                    >Cross-platform mobile apps</span
+                  >
+                </div>
+              </a>
+              <a href="laravel.html" class="dropdown-item">
+                <i class="fab fa-laravel"></i>
+                <div>
+                  <strong>Laravel</strong>
+                  <span
+                    data-en="Powerful backend solutions"
+                    data-ar="حلول خلفية قوية"
+                    >Powerful backend solutions</span
+                  >
+                </div>
+              </a>
+              <a href="ai-integration.html" class="dropdown-item">
+                <i class="fas fa-brain"></i>
+                <div>
+                  <strong
+                    data-en="AI Integration"
+                    data-ar="دمج الذكاء الاصطناعي"
+                    >AI Integration</strong
+                  >
+                  <span
+                    data-en="Smart automation & ML"
+                    data-ar="أتمتة ذكية وتعلم آلي"
+                    >Smart automation & ML</span
+                  >
+                </div>
+              </a>
+              <a href="full-stack.html" class="dropdown-item">
+                <i class="fas fa-code"></i>
+                <div>
+                  <strong data-en="Full Stack" data-ar="تطوير متكامل"
+                    >Full Stack</strong
+                  >
+                  <span data-en="End-to-end development" data-ar="تطوير شامل"
+                    >End-to-end development</span
+                  >
+                </div>
+              </a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#contact">
+              <span data-en="Contact" data-ar="اتصل بنا">Contact</span>
+              <i class="fas fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="tel:+212715072548" class="dropdown-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong data-en="Call Us" data-ar="اتصل بنا">Call Us</strong>
+                  <span>+212 715 072 548</span>
+                </div>
+              </a>
+              <a href="https://wa.me/212719154879" class="dropdown-item">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                  <strong data-en="WhatsApp" data-ar="واتساب">WhatsApp</strong>
+                  <span>+212 719 154 879</span>
+                </div>
+              </a>
+              <a href="mailto:padaskass@gmail.com" class="dropdown-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <strong data-en="Email" data-ar="البريد الإلكتروني"
+                    >Email</strong
+                  >
+                  <span>padaskass@gmail.com</span>
+                </div>
+              </a>
+              <a href="book-meeting.html" class="dropdown-item">
+                <i class="fas fa-calendar"></i>
+                <div>
+                  <strong data-en="Book Meeting" data-ar="احجز اجتماع"
+                    >Book Meeting</strong
+                  >
+                  <span data-en="Schedule consultation" data-ar="جدولة استشارة"
+                    >Schedule consultation</span
+                  >
+                </div>
+              </a>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#about">
+              <span>About</span>
+              <i class="fas fa-chevron-down"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="our-team.html" class="dropdown-item">
+                <i class="fas fa-users"></i>
+                <div>
+                  <strong data-en="Our Team" data-ar="فريقنا">Our Team</strong>
+                  <span data-en="Meet the experts" data-ar="تعرف على الخبراء"
+                    >Meet the experts</span
+                  >
+                </div>
+              </a>
+              <a href="achievements.html" class="dropdown-item">
+                <i class="fas fa-trophy"></i>
+                <div>
+                  <strong data-en="Achievements" data-ar="الإنجازات"
+                    >Achievements</strong
+                  >
+                  <span data-en="Success stories" data-ar="قصص النجاح"
+                    >Success stories</span
+                  >
+                </div>
+              </a>
+              <a href="partners.html" class="dropdown-item">
+                <i class="fas fa-handshake"></i>
+                <div>
+                  <strong data-en="Partners" data-ar="الشركاء">Partners</strong>
+                  <span
+                    data-en="Trusted collaborators"
+                    data-ar="المتعاونون الموثوقون"
+                    >Trusted collaborators</span
+                  >
+                </div>
+              </a>
+              <a href="our-story.html" class="dropdown-item">
+                <i class="fas fa-history"></i>
+                <div>
+                  <strong data-en="Our Story" data-ar="قصتنا">Our Story</strong>
+                  <span data-en="Journey & vision" data-ar="الرحلة والرؤية"
+                    >Journey & vision</span
+                  >
+                </div>
+              </a>
+            </div>
+          </li>
+        </ul>
+        <button class="lang-toggle" id="langToggle">
+          <i class="fas fa-globe"></i>
+          <span id="currentLang">EN</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <h1
+        class="section-title"
+        data-en="Revolutionizing the World with Artificial Intelligence"
+        data-ar="إحداث ثورة في العالم بالذكاء الاصطناعي"
+      >
+        Revolutionizing the World with Artificial Intelligence
+      </h1>
+      <p
+        class="section-subtitle"
+        data-en="Innovative AI-powered projects solving real-world problems and shaping the digital future with smart, scalable solutions."
+        data-ar="مشاريع مبتكرة مدعومة بالذكاء الاصطناعي لحل المشاكل الواقعية وتشكيل المستقبل الرقمي بحلول ذكية وقابلة للتطوير."
+      >
+        Innovative AI-powered projects solving real-world problems and shaping
+        the digital future with smart, scalable solutions.
+      </p>
+
+      <div class="projects-grid">
+        <!-- AI Drug Analysis -->
+        <div>
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYUA1FptQQneVNIJUl_sQSEbO9fG3ogK2BP9AwmEBvSBhFpNa28komipy9qhsVJSF6WcyxbfQaI_4McWEZD-kRuZinAa81ix8JcHNufXOJ5vG9xshit3Bpay1ZJ1W6DkfgDlKoQSaLo6FCeEdGiO6JjcoMwUzrsFC5dLHUn5bAXYy5FLQgMPHLanrkwjE6/s320/pharmccy.png"
+              alt="AI Drug Analysis"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Drug Analysis"
+                data-ar="تحليل الأدوية "
+              >
+                AI Drug Analysis
+              </h3>
+              <p
+                class="project-description"
+                data-en="Capture a photo of any medicine package or pill and instantly receive detailed information about its components, dosage, and usage."
+                data-ar="التقط صورة لأي عبوة دواء أو حبة واحصل فورًا على معلومات مفصلة حول مكوناتها وجرعتها واستخدامها."
+              >
+                Capture a photo of any medicine package or pill and instantly
+                receive detailed information about its components, dosage, and
+                usage.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">4.8k</span>
+                <span class="web-count">
+                  <a
+                    href="https://pharmaceutical.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="html/proj01.html"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Vehicle Analysis -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivj8bTMjsa3u_snYPiO3IsIuX0whUl113Mfirt2n_eB2kO-H4TUrqXbR4pVL4eg1fBnpLxqmu7L5K9HQ-HkKRDLXaNcZRsdiE1wyjb7GENmlAU7oony5Jjjd5VVJgIFSBZ6BWJLIYlFy5i8jEcVOZExg-hOkIBA4uTievIpNXf3FtA6Utne4CJj5L0VBep/s320/vanch.png"
+              alt="AI Vehicle Analysis"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Vehicle Analysis"
+                data-ar="تحليل المركبات "
+              >
+                AI Vehicle Analysis
+              </h3>
+              <p
+                class="project-description"
+                data-en="Identify any car by image — brand, model, manufacturing year, estimated market price, and mechanical condition."
+                data-ar="حدد أي سيارة من الصورة - العلامة التجارية والموديل وسنة الصنع والسعر التقديري والحالة الميكانيكية."
+              >
+                Identify any car by image — brand, model, manufacturing year,
+                estimated market price, and mechanical condition.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">4.6k</span>
+                <span class="web-count">
+                  <a
+                    href="https://vehicleanalysis.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="https://dev25amin.github.io/App-vansh-cars/"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Plant Analysis -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_2DALSSU1Lv4FUz1dQUMDV1RuQbSHWoonESW_Jd-yHlPSEg0qSzjDRl3DvuyuBHrs-ewLNaobIvpM9wnOpk6zrn_idoy9f0YzroxowNLNy7_7HbtREv_hAfxBoc9KiL89Zl5VfDrkXI02yxyLGhNWYEfBNVtdv9V82nEg06xpXr-KDpet7l7jaApYAmww/s320/plnt.png"
+              alt="AI Plant Detection"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Plant & Fruit Recognition"
+                data-ar="التعرف على النباتات والفواكه "
+              >
+                AI Plant & Fruit Recognition
+              </h3>
+              <p
+                class="project-description"
+                data-en="Scan any plant, fruit, or seed to detect its type, health condition, suitable environment, and nutritional value."
+                data-ar="امسح أي نبات أو فاكهة أو بذرة للكشف عن نوعها وحالتها الصحية والبيئة المناسبة والقيمة الغذائية."
+              >
+                Scan any plant, fruit, or seed to detect its type, health
+                condition, suitable environment, and nutritional value.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">5.2k</span>
+                <span class="web-count">
+                  <a
+                    href="https://plantanalysis.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="html/proj01.html"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Plant Analysis (Duplicate) -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAO4LrO7p89kaKVWPWr_4pVI73lgCgmBqGEi-IxneevlhEbVyrUVdHRulKyhPdGdNNLkMHp8vJKlhFLIqoA0E2VmtlInGey0-_UCW5cgcPBg6j6F-hQxiu8imhlqJCIjQHY1iOXTpqj0XBdQsLO7h-9_gS9y9alm_Wz8BtQ7PqNAL3mg-OOBSyA7Fe8ysz/s320/car2.png"
+              alt="AI Plant Detection"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="Smart car mechanic"
+                data-ar="ميكانيكي السيارات الذكي"
+              >
+                Smart car mechanic
+              </h3>
+              <p
+                class="project-description"
+                data-en="Scan any plant, fruit, or seed to detect its type, health condition, suitable environment, and nutritional value."
+                data-ar="امسح أي نبات أو فاكهة أو بذرة للكشف عن نوعها وحالتها الصحية والبيئة المناسبة والقيمة الغذائية."
+              >
+                Scan any plant, fruit, or seed to detect its type, health
+                condition, suitable environment, and nutritional value.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">5.2k</span>
+                <span class="web-count">
+                  <a
+                    href="https://carasstnt2.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="html/proj01.html"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Insect Recognition -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVTcS26yocWS1fT-20JQbx5N5L8n44RMaZXc7rLgT7iPVsmk0_zxMJdQ7kU985H-9Z1-fiMXfj7znXSDx441seGlm_kEK4R-s3lqpWxotm8K1nY0Jjs8PUIfhy_o7PAQmGXIaS3sBOC_inmgJpJfU5vjJPXtVjmDt48_-OYRAYJGonUkOPrhKWwtuAT45T/s320/011.png"
+              alt="AI Insect Recognition"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Insect & Species Detection"
+                data-ar=" صفحات لإدارة المنتجات"
+              >
+                Pages Product Management
+              </h3>
+              <p
+                class="project-description"
+                data-en="Discover any insect species with one photo — learn about its behavior, environment, and potential health or ecological impact."
+                data-ar="اكتشف أي نوع من الحشرات بصورة واحدة - تعرف على سلوكها وبيئتها وتأثيرها الصحي أو البيئي المحتمل."
+              >
+                Discover any insect species with one photo — learn about its
+                behavior, environment, and potential health or ecological
+                impact.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">6.1k</span>
+                <span class="web-count">
+                  <a
+                    href="https://productmanagementweb.youtubedownload.space/login"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="html/proj01.html"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Instant Answers -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhp4cpAjEIc76UJVQCxOlH4ktax_qa_m6qiGorXMoZuBD-u7VvBEh4POw1GyE8-vjq6UWUPfL5eLxIh60kEWtjHn-yuc0VC-FLWf6E_3Tz4aF89ipGJuV-_prP-WDgCUdM_tppQFq0o_xv-2DD0M1bIWiAxV0gGII2iCA7lMn_igwPF0CLoBReniA7KyFyd/s320/examm.png"
+              alt="AI Instant Answers"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Instant Exam Answers"
+                data-ar="إجابات الامتحانات الفورية "
+              >
+                AI Instant Exam Answers
+              </h3>
+              <p
+                class="project-description"
+                data-en="Take a photo of any question or exam sheet and let AI instantly detect and display the correct answers with explanations."
+                data-ar="التقط صورة لأي سؤال أو ورقة امتحان ودع الذكاء الاصطناعي يكتشف ويعرض الإجابات الصحيحة مع الشروحات فورًا."
+              >
+                Take a photo of any question or exam sheet and let AI instantly
+                detect and display the correct answers with explanations.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">7.4k</span>
+                <span class="web-count">
+                  <a
+                    href="https://examanalysis.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="https://dev25amin.github.io/app/"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Exam Generator -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWCjUGaMlQ7oI2CBo9drwkjXDT1xNZE_4HtVB_ylkjOXg4OsrnrSuYVuS20xLjthZHC9Y-gRYfU-SaNHG6cDbTrPEKZgx8O6S0tNopatToRVBaDym8LMCFshzKIy16HENq_QrdJm_Tf4p056KCRZcZwNedNUOIY69ZCWZgJO6yaCGwLIdT_khxVFXY9kwC/s320/examprf.png"
+              alt="AI Exam Creator"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Exam Creator & Corrector"
+                data-ar="منشئ ومصحح الامتحانات "
+              >
+                AI Exam Creator & Corrector
+              </h3>
+              <p
+                class="project-description"
+                data-en="Teachers can auto-generate exams, let AI correct student answers, and instantly display grades and performance analytics."
+                data-ar="يمكن للمعلمين إنشاء الامتحانات تلقائيًا ودع الذكاء الاصطناعي يصحح إجابات الطلاب ويعرض الدرجات والتحليلات فورًا."
+              >
+                Teachers can auto-generate exams, let AI correct student
+                answers, and instantly display grades and performance analytics.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">5.9k</span>
+                <span class="web-count">
+                  <a
+                    href="https://createexams.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="https://dev25amin.github.io/App-Create-Exams/"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Marketing -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXkUpDaSAT2wo-eiu5pR5SNYN93gS3simSWzDisctFP_uY_gVoRRoEcqSeyzQLCKu9yqlrgCqklKuA-EyOuB-RYehRZPvnU-xkweWtXkEnGnzpPRofBReG2fKrSQBn5fvRtPRh7VKGMaSZhJZCSs8PfDO0yk7nG8oCXiNCcqKClvbhU9XYqx3ZBwu5ASt0/s320/clin.png"
+              alt="AI Marketing"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="AI Product Marketing"
+                data-ar="التسويق بالذكاء الاصطناعي"
+              >
+                AI Product Marketing
+              </h3>
+              <p
+                class="project-description"
+                data-en="AI-powered system that analyzes products and audiences to create automatic, high-conversion marketing campaigns with adaptive visuals and text."
+                data-ar="نظام مدعوم بالذكاء الاصطناعي يحلل المنتجات والجماهير لإنشاء حملات تسويقية تلقائية عالية التحويل مع صور ونصوص قابلة للتكيف."
+              >
+                AI-powered system that analyzes products and audiences to create
+                automatic, high-conversion marketing campaigns with adaptive
+                visuals and text.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">6.4k</span>
+                <span class="web-count">
+                  <a
+                    href="https://youtubedownload.space/home"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="html/proj01.html"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Doctor -->
+        <div style="text-decoration: none">
+          <div class="project-card">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9Jk-5BZzZnpZ1ONzp1qc4V_F8gRS3jR6MRKZkllhlPXXGlyQTf7Ke40lG2B5Bp3fmv-c_RbhO25Rjrl3azi-UQNwW4aQgv0EOkardH0fVQ0yEkJ99ZXFw2CYlXg_hzhuOlsNmlqyYUFienss9LKGhO34TtUetKOn0tRqIMYOqLKy5gBA1BjQU4_mooUC1/s320/txtanlz.png"
+              alt="AI Doctor"
+              class="project-image"
+            />
+            <div class="project-info">
+              <h3
+                class="project-title"
+                data-en="Text analysis"
+                data-ar="تحليل النصوص "
+              >
+                Text analysis
+              </h3>
+              <p
+                class="project-description"
+                data-en="Describe your symptoms or upload a voice note — AI analyzes your case, detects possible diagnoses, and suggests treatment directions instantly."
+                data-ar="صف أعراضك أو ارفع رسالة صوتية - يحلل الذكاء الاصطناعي حالتك ويكتشف التشخيصات المحتملة ويقترح اتجاهات العلاج فورًا."
+              >
+                Describe your symptoms or upload a voice note — AI analyzes your
+                case, detects possible diagnoses, and suggests treatment
+                directions instantly.
+              </p>
+              <div class="project-rating">
+                <span class="stars">★★★★★</span>
+                <span class="review-count">8.2k</span>
+                <span class="web-count">
+                  <a
+                    href="https://vocilaweb2.youtubedownload.space/"
+                    style="text-decoration: none"
+                    title="site-web"
+                    >🌏</a
+                  ></span
+                >
+                <span class="app-count">
+                  <a
+                    href="html/proj01.html"
+                    style="text-decoration: none"
+                    title="application-mobile"
+                    >📲</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Clients Carousel Section -->
+    <section class="clients-section">
+      <h2
+        class="section-title"
+        data-en="Our Trusted Partners"
+        data-ar="شركاؤنا الموثوقون"
+      >
+        Our Trusted Partners
+      </h2>
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1200px-React-icon.svg.png"
+              alt="React"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/1200px-Laravel.svg.png"
+              alt="Laravel"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1200px-Python-logo-notext.svg.png"
+              alt="Python"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png"
+              alt="JavaScript"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png"
+              alt="Node.js"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/1200px-Tailwind_CSS_Logo.svg.png"
+              alt="Tailwind"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Nextjs-logo.svg/1200px-Nextjs-logo.svg.png"
+              alt="Next.js"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/1200px-MongoDB_Logo.svg.png"
+              alt="MongoDB"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/1200px-Git_icon.svg.png"
+              alt="Git"
+            />
+          </div>
+          <div class="client-logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vimlogo.svg/1200px-Vimlogo.svg.png"
+              alt="Docker"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 data-en="About Us" data-ar="من نحن">About Us</h3>
+          <p
+            data-en="We specialize in creating cutting-edge mobile and web applications using React Native, Laravel, and AI technologies."
+            data-ar="نحن متخصصون في إنشاء تطبيقات الجوال والويب المتطورة باستخدام React Native و Laravel وتقنيات الذكاء الاصطناعي."
+          >
+            We specialize in creating cutting-edge mobile and web applications
+            using React Native, Laravel, and AI technologies.
+          </p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Services" data-ar="الخدمات">Services</h3>
+          <a
+            href="react-native.html"
+            data-en="React Native Development"
+            data-ar="تطوير React Native"
+            >React Native Development</a
+          >
+          <a
+            href="laravel.html"
+            data-en="Laravel Backend"
+            data-ar="Laravel للخادم"
+            >Laravel Backend</a
+          >
+          <a
+            href="ai-integration.html"
+            data-en="AI Integration"
+            data-ar="دمج الذكاء الاصطناعي"
+            >AI Integration</a
+          >
+          <a
+            href="full-stack.html"
+            data-en="Full Stack Solutions"
+            data-ar="حلول متكاملة"
+            >Full Stack Solutions</a
+          >
+          <a href="#" data-en="UI/UX Design" data-ar="تصميم واجهات المستخدم"
+            >UI/UX Design</a
+          >
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+          <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+          <a href="#portfolio" data-en="Portfolio" data-ar="معرض الأعمال"
+            >Portfolio</a
+          >
+          <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+          <a href="our-story.html" data-en="About Us" data-ar="من نحن"
+            >About Us</a
+          >
+          <a href="book-meeting.html" data-en="Contact" data-ar="اتصل بنا"
+            >Contact</a
+          >
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h3>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+212715072548">+212 715 072 548</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <a href="https://wa.me/212719154879">+212 719 154 879</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:padaskass@gmail.com">padaskass@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-google"></i>
+            <a href="">S.A.FutureWorks@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p
+          data-en="© 2024 S.A.F.W. All rights reserved. Built with passion and innovation."
+          data-ar="© 2024 S.A.F.W. جميع الحقوق محفوظة. بُني بشغف وابتكار."
+        >
+          &copy; 2024 S.A.F.W. All rights reserved. Built with passion and
+          innovation.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
