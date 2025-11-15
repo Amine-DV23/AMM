@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laravel Development - S.A.F.W</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0a1929 0%, #1a1a2e 100%);
+        min-height: 100vh;
+        color: #e0e0e0;
+        line-height: 1.6;
+      }
+
+      header {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid rgba(245, 87, 108, 0.3);
+      }
+
+      .site-name {
+        font-size: 1.5rem;
+        font-weight: bold;
+        background: linear-gradient(135deg, #f8a5c2 0%, #f093fb 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .back-btn {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        border: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-shadow: 0 4px 15px rgba(245, 87, 108, 0.3);
+      }
+
+      .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(245, 87, 108, 0.5);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 3rem auto;
+        padding: 0 2rem;
+      }
+
+      .hero-section {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 3rem;
+        margin-bottom: 3rem;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .hero-icon {
+        font-size: 5rem;
+        background: linear-gradient(135deg, #f8a5c2 0%, #f093fb 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 1rem;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, #f8a5c2 0%, #f093fb 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .subtitle {
+        font-size: 1.2rem;
+        color: #b0b0b0;
+        line-height: 1.8;
+      }
+
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+      }
+
+      .feature-card {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 15px;
+        padding: 2rem;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .feature-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        border-color: rgba(245, 87, 108, 0.2);
+      }
+
+      .feature-icon {
+        font-size: 3rem;
+        background: linear-gradient(135deg, #f8a5c2 0%, #f093fb 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 1rem;
+      }
+
+      .feature-card h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        color: #e0e0e0;
+      }
+
+      .feature-card p {
+        color: #b0b0b0;
+        line-height: 1.6;
+      }
+
+      .tech-stack {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 3rem;
+        margin: 3rem 0;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .tech-stack h2 {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        color: #e0e0e0;
+      }
+
+      .tech-items {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+      }
+
+      .tech-item {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 30px;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(245, 87, 108, 0.3);
+      }
+
+      .tech-item:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(245, 87, 108, 0.5);
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 0 1rem;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        .hero-section {
+          padding: 2rem 1.5rem;
+        }
+
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .tech-items {
+          gap: 1rem;
+        }
+
+        .tech-item {
+          padding: 0.8rem 1.5rem;
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo-section">
+          <div class="logo">
+            <img src="logo.png" alt="S.A.F.W Logo" />
+          </div>
+          <div class="site-name">S.A.F.W</div>
+        </div>
+        <a href="index.html" class="back-btn">
+          <i class="fas fa-arrow-left"></i>
+          Back to Home
+        </a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="hero-section">
+        <i class="fab fa-laravel hero-icon"></i>
+        <h1>Laravel Development</h1>
+        <p class="subtitle">
+          Powerful backend solutions built with Laravel - the PHP framework for
+          web artisans. Create robust, scalable, and maintainable applications
+          with elegant syntax and modern features.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <i class="fas fa-shield-alt feature-icon"></i>
+          <h3>Enhanced Security</h3>
+          <p>
+            Built-in protection against SQL injection, XSS, and CSRF attacks.
+            Laravel's security features keep your applications and data safe
+            from common vulnerabilities.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fas fa-database feature-icon"></i>
+          <h3>Eloquent ORM</h3>
+          <p>
+            Work with databases using intuitive, expressive syntax. Eloquent
+            makes database operations simple and elegant while maintaining
+            powerful query capabilities.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fas fa-route feature-icon"></i>
+          <h3>RESTful APIs</h3>
+          <p>
+            Build robust APIs with Laravel's routing and resource controllers.
+            Create scalable backend services that power web and mobile
+            applications efficiently.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fas fa-tasks feature-icon"></i>
+          <h3>Task Scheduling</h3>
+          <p>
+            Automate repetitive tasks with Laravel's built-in scheduler. Run
+            background jobs, send emails, clean data, and more with simple,
+            expressive syntax.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fas fa-bolt feature-icon"></i>
+          <h3>High Performance</h3>
+          <p>
+            Optimize your applications with Laravel's caching system, queue
+            management, and performance tools. Deliver fast, responsive
+            experiences to your users.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <i class="fas fa-tools feature-icon"></i>
+          <h3>Rich Ecosystem</h3>
+          <p>
+            Leverage powerful packages like Sanctum, Horizon, and Telescope.
+            Laravel's ecosystem provides everything you need to build modern web
+            applications.
+          </p>
+        </div>
+      </div>
+
+      <div class="tech-stack">
+        <h2>Technologies We Use</h2>
+        <div class="tech-items">
+          <div class="tech-item">Laravel 11</div>
+          <div class="tech-item">MySQL / PostgreSQL</div>
+          <div class="tech-item">Redis</div>
+          <div class="tech-item">Laravel Sanctum</div>
+          <div class="tech-item">Eloquent ORM</div>
+          <div class="tech-item">Laravel Horizon</div>
+          <div class="tech-item">Docker</div>
+          <div class="tech-item">Laravel Vapor</div>
+          <div class="tech-item">AWS / DigitalOcean</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

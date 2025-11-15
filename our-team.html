@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Team - S.A.F.W</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0a1929 0%, #1a1a2e 100%);
+        min-height: 100vh;
+        color: #e0e0e0;
+        line-height: 1.6;
+      }
+
+      header {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid rgba(102, 126, 234, 0.3);
+      }
+
+      .site-name {
+        font-size: 1.5rem;
+        font-weight: bold;
+        background: linear-gradient(135deg, #7c93e6 0%, #9f7aea 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .back-btn {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+      }
+
+      .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 3rem auto;
+        padding: 0 2rem;
+      }
+
+      .hero-section {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 3rem;
+        margin-bottom: 3rem;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, #7c93e6 0%, #9f7aea 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .subtitle {
+        font-size: 1.2rem;
+        color: #b0b0b0;
+        line-height: 1.8;
+      }
+
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+      }
+
+      .team-card {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .team-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        border-color: rgba(102, 126, 234, 0.2);
+      }
+
+      .member-photo {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        margin: 0 auto 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
+        color: white;
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+      }
+
+      .member-name {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: #e0e0e0;
+      }
+
+      .member-role {
+        color: #7c93e6;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      .member-bio {
+        color: #b0b0b0;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+      }
+
+      .member-skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        justify-content: center;
+      }
+
+      .skill-tag {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 0.4rem 1rem;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+      }
+
+      .social-links {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        margin-top: 1rem;
+      }
+
+      .social-link {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+      }
+
+      .social-link:hover {
+        transform: scale(1.1);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.5);
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 0 1rem;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        .hero-section {
+          padding: 2rem 1.5rem;
+        }
+
+        .team-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo-section">
+          <div class="logo">
+            <img src="logo.png" alt="S.A.F.W Logo" />
+          </div>
+          <div class="site-name">S.A.F.W</div>
+        </div>
+        <a href="index.html" class="back-btn">
+          <i class="fas fa-arrow-left"></i>
+          Back to Home
+        </a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="hero-section">
+        <h1>Meet Our Expert Team</h1>
+        <p class="subtitle">
+          Talented professionals dedicated to delivering exceptional solutions.
+          Our diverse team brings together expertise in development, design, and
+          innovation.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="member-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 class="member-name">Alex Johnson</h3>
+          <p class="member-role">Lead Full Stack Developer</p>
+          <p class="member-bio">
+            10+ years building scalable web applications. Passionate about clean
+            code and innovative solutions.
+          </p>
+          <div class="member-skills">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">AWS</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="member-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 class="member-name">Sarah Chen</h3>
+          <p class="member-role">AI/ML Specialist</p>
+          <p class="member-bio">
+            Expert in machine learning and artificial intelligence. Transforms
+            complex data into actionable insights.
+          </p>
+          <div class="member-skills">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">NLP</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="member-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 class="member-name">Mohammed Ali</h3>
+          <p class="member-role">Mobile App Developer</p>
+          <p class="member-bio">
+            Specializes in React Native development. Creates beautiful,
+            performant mobile experiences.
+          </p>
+          <div class="member-skills">
+            <span class="skill-tag">React Native</span>
+            <span class="skill-tag">iOS</span>
+            <span class="skill-tag">Android</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="member-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 class="member-name">Emma Rodriguez</h3>
+          <p class="member-role">Backend Architect</p>
+          <p class="member-bio">
+            Laravel expert with deep knowledge of scalable system design and
+            database optimization.
+          </p>
+          <div class="member-skills">
+            <span class="skill-tag">Laravel</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Redis</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="member-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 class="member-name">David Kim</h3>
+          <p class="member-role">UI/UX Designer</p>
+          <p class="member-bio">
+            Creates intuitive, beautiful interfaces. Focuses on user-centered
+            design and accessibility.
+          </p>
+          <div class="member-skills">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">UI Design</span>
+            <span class="skill-tag">Prototyping</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="member-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 class="member-name">Lisa Anderson</h3>
+          <p class="member-role">DevOps Engineer</p>
+          <p class="member-bio">
+            Ensures seamless deployment and infrastructure management. Expert in
+            cloud solutions.
+          </p>
+          <div class="member-skills">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">CI/CD</span>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

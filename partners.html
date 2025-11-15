@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Partners - S.A.F.W</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0a1929 0%, #1a1a2e 100%);
+        min-height: 100vh;
+        color: #e0e0e0;
+        line-height: 1.6;
+      }
+
+      header {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid rgba(79, 172, 254, 0.3);
+      }
+
+      .site-name {
+        font-size: 1.5rem;
+        font-weight: bold;
+        background: linear-gradient(135deg, #6bb9ff 0%, #2aefff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .back-btn {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        color: white;
+        border: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+      }
+
+      .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(79, 172, 254, 0.5);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 3rem auto;
+        padding: 0 2rem;
+      }
+
+      .hero-section {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 3rem;
+        margin-bottom: 3rem;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, #6bb9ff 0%, #2aefff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .subtitle {
+        font-size: 1.2rem;
+        color: #b0b0b0;
+        line-height: 1.8;
+      }
+
+      .partners-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+      }
+
+      .partner-card {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 2.5rem;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .partner-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        border-color: rgba(79, 172, 254, 0.2);
+      }
+
+      .partner-logo {
+        width: 100px;
+        height: 100px;
+        margin: 0 auto 1.5rem;
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
+        color: white;
+        box-shadow: 0 5px 15px rgba(79, 172, 254, 0.4);
+      }
+
+      .partner-card h3 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: #e0e0e0;
+      }
+
+      .partner-type {
+        color: #6bb9ff;
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+        font-weight: 600;
+      }
+
+      .partner-card p {
+        color: #b0b0b0;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+      }
+
+      .partner-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: #6bb9ff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        padding: 0.5rem 1rem;
+        border-radius: 10px;
+        background: rgba(79, 172, 254, 0.1);
+      }
+
+      .partner-link:hover {
+        color: #2aefff;
+        background: rgba(79, 172, 254, 0.2);
+        transform: translateY(-2px);
+      }
+
+      .benefits-section {
+        background: rgba(30, 41, 59, 0.7);
+        border-radius: 20px;
+        padding: 3rem;
+        margin: 3rem 0;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .benefits-section h2 {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        color: #e0e0e0;
+      }
+
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+      }
+
+      .benefit-item {
+        text-align: center;
+        padding: 1.5rem;
+        border-radius: 15px;
+        background: rgba(79, 172, 254, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .benefit-item:hover {
+        transform: translateY(-5px);
+        background: rgba(79, 172, 254, 0.15);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .benefit-icon {
+        font-size: 2.5rem;
+        background: linear-gradient(135deg, #6bb9ff 0%, #2aefff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 1rem;
+      }
+
+      .benefit-item h4 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+        color: #e0e0e0;
+      }
+
+      .benefit-item p {
+        color: #b0b0b0;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 0 1rem;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        .hero-section {
+          padding: 2rem 1.5rem;
+        }
+
+        .partners-grid,
+        .benefits-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .partner-card,
+        .benefit-item {
+          padding: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo-section">
+          <div class="logo">
+            <img src="logo.png" alt="S.A.F.W Logo" />
+          </div>
+          <div class="site-name">S.A.F.W</div>
+        </div>
+        <a href="index.html" class="back-btn">
+          <i class="fas fa-arrow-left"></i>
+          Back to Home
+        </a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="hero-section">
+        <h1>Our Trusted Partners</h1>
+        <p class="subtitle">
+          Collaborating with industry leaders to deliver exceptional solutions.
+          Together, we create value and drive innovation for our clients.
+        </p>
+      </div>
+
+      <div class="partners-grid">
+        <div class="partner-card">
+          <div class="partner-logo">
+            <i class="fab fa-aws"></i>
+          </div>
+          <h3>Amazon Web Services</h3>
+          <p class="partner-type">Technology Partner</p>
+          <p>
+            Leveraging AWS cloud infrastructure to build scalable, reliable
+            applications for our clients worldwide.
+          </p>
+          <a href="#" class="partner-link">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-logo">
+            <i class="fab fa-microsoft"></i>
+          </div>
+          <h3>Microsoft Azure</h3>
+          <p class="partner-type">Cloud Partner</p>
+          <p>
+            Implementing enterprise solutions using Microsoft's robust cloud
+            platform and services.
+          </p>
+          <a href="#" class="partner-link">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-logo">
+            <i class="fab fa-google"></i>
+          </div>
+          <h3>Google Cloud</h3>
+          <p class="partner-type">AI & Cloud Partner</p>
+          <p>
+            Utilizing Google's AI and machine learning capabilities to create
+            intelligent applications.
+          </p>
+          <a href="#" class="partner-link">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-logo">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h3>OpenAI</h3>
+          <p class="partner-type">AI Partner</p>
+          <p>
+            Integrating cutting-edge AI models to revolutionize how businesses
+            interact with technology.
+          </p>
+          <a href="#" class="partner-link">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-logo">
+            <i class="fab fa-stripe"></i>
+          </div>
+          <h3>Stripe</h3>
+          <p class="partner-type">Payment Partner</p>
+          <p>
+            Implementing secure, seamless payment processing solutions for
+            e-commerce platforms.
+          </p>
+          <a href="#" class="partner-link">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="partner-card">
+          <div class="partner-logo">
+            <i class="fab fa-react"></i>
+          </div>
+          <h3>React Community</h3>
+          <p class="partner-type">Technology Partner</p>
+          <p>
+            Active contributors to the React ecosystem, staying at the forefront
+            of web development.
+          </p>
+          <a href="#" class="partner-link">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="benefits-section">
+        <h2>Partnership Benefits</h2>
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <i class="fas fa-handshake benefit-icon"></i>
+            <h4>Strategic Collaboration</h4>
+            <p>
+              Work together to achieve common goals and deliver exceptional
+              results.
+            </p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-lightbulb benefit-icon"></i>
+            <h4>Innovation Access</h4>
+            <p>
+              Get early access to cutting-edge technologies and innovative
+              solutions.
+            </p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-certificate benefit-icon"></i>
+            <h4>Certified Expertise</h4>
+            <p>
+              Benefit from our certified professionals and proven methodologies.
+            </p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-award benefit-icon"></i>
+            <h4>Quality Assurance</h4>
+            <p>
+              Guaranteed high-quality deliverables backed by industry standards.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
